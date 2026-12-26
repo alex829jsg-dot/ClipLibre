@@ -13,7 +13,3 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-
-rootProject.name = "ClipLibre"
-include(":app")
-
