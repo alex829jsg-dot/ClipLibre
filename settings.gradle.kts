@@ -16,3 +16,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "ClipLibre"
 include(":app")
+
